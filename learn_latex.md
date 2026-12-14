@@ -74,3 +74,16 @@
         11. \hline
         12. \end{tabular}
         13. \end{table}
+# 数学公式
+    1. a \times b a*b
+    2. \frac{a}{b}  a/b
+    3. + - = 一样
+    4. a^{b} a的b次方
+    5. x_1 下标 多个字符需要{}包起来
+    6. \sqrt{} 开方
+    7. \label{eq:name} 公式打标签
+    8. \ref{eq:name} 引用标签
+# 希腊字母
+    1. \alpha
+    2. \beta
+    3. \gamma

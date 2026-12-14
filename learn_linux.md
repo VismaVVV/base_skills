@@ -1,3 +1,5 @@
+# Linux笔记
+
 # 一、基本指令
 
 ## 1、跳转 cd
@@ -6,7 +8,7 @@ cd 文件夹
 
 cd .. 上一级
 
-cd ~ 家目录
+cd \~ 家目录
 
 ## 2、 显示 ls
 
@@ -64,15 +66,15 @@ cat file 查看短文件
 
 less file 查看长文件
 
-    空格   下一页
+<span style="color: rgb(5, 162, 239);">空格   下一页</span>
 
-    b      上一页
+<span style="color: rgb(5, 162, 239);">b      上一页</span>
 
-    /关键词 搜索
+<span style="color: rgb(5, 162, 239);">/关键词 搜索</span>
 
-    n      下一个结果
+<span style="color: rgb(5, 162, 239);">n      下一个结果</span>
 
-    q      退出
+<span style="color: rgb(5, 162, 239);">q      退出</span>
 
 ## 3、查看头尾 head tail
 
@@ -119,7 +121,7 @@ chmod val 文件 设置权限
 
 ps aux 查看所有进程
 
-ps aux | grep ‘[n]nUNet’ 查看所有进程->管道->查找nnUNet进程
+ps aux | grep ‘\[n]nUNet’ 查看所有进程->管道->查找nnUNet进程
 
 ps -eo user,pid,ppid,%cpu,%mem,%etime,stat,cmd | grep nnUNet
 
@@ -155,7 +157,7 @@ kill -9 PID 强制停止
 
 ## 1、远程登陆 ssh
 
-ssh -p 2222 user@host
+<span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(235, 238, 242);">ssh -p 2222 user@host</span></span>
 
 ## 2、跨机器复制文件 scp
 
@@ -188,73 +190,19 @@ wget -c https://example.com/file.zip   # 断点续传
 wget -r -np https://example.com/dir/   # 递归下载目录
 ```
 
-比 curl 更“下载器”一点，支持断点续传、递归下载。
+<span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">比 curl 更“下载器”一点，支持断点续传、递归下载。</span></span>
 
 ## 5、打包/解包 tar
 
-| 
-**选项**
+| **<span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">选项</span></span>** | **<span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">含义</span></span>**            |
+| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `c`                                                                                                            | <span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">create 创建</span></span>         |
+| `x`                                                                                                            | <span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">extract 解压</span></span>        |
+| `t`                                                                                                            | <span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">list 列出</span></span>           |
+| `z`                                                                                                            | <span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">gzip 压缩</span></span>           |
+| `v`                                                                                                            | <span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">verbose 显示过程</span></span>      |
+| `f`                                                                                                            | <span style="color: rgb(15, 17, 21);"><span style="background-color: rgb(255, 255, 255);">file 指定文件名（必须放最后）</span></span> |
 
- | 
-
-**含义**
-
- |
-| --- | --- |
-| 
-
-`c`
-
- | 
-
-create 创建
-
- |
-| 
-
-`x`
-
- | 
-
-extract 解压
-
- |
-| 
-
-`t`
-
- | 
-
-list 列出
-
- |
-| 
-
-`z`
-
- | 
-
-gzip 压缩
-
- |
-| 
-
-`v`
-
- | 
-
-verbose 显示过程
-
- |
-| 
-
-`f`
-
- | 
-
-file 指定文件名（必须放最后）
-
- |
 
 ```
 # 打包压缩
