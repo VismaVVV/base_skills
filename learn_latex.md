@@ -100,7 +100,12 @@
     6. \sqrt{} 开方
     7. \label{eq:name} 公式、标题打标签
     8. \ref{eq:name} 引用标签
-    9. 
+    9. 多个公式一起写：align环境  &给后面对齐， \\换行
+       1.  usepackage{amsmath}
+       2.  begin{align}
+       3.  a+b&=1 \\
+       4.  x+y&=2 \\
+       5.  end{align}
 # 希腊字母
     1. \alpha
     2. \beta
@@ -109,3 +114,23 @@
 
 # 其他符号
     1. ^\circ\mathrm{C} 摄氏度
+
+# 页面格式
+    1.  页边距
+        1.  \usepackage[top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}  or
+        2.  \usepackage[margin=2.5cm]{geometry}   页边距
+    2.  行间距
+        1.  \usepackage{setspace}
+        2.  \onehalfspacing 1.5倍行距
+        3.  \doublespacing 2倍行距
+        4.  \begin{spacing}{2}
+        5.  这里是 2 倍行距的内容。
+        6.  \end{spacing}
+    3.  首行缩进
+        1.  \setlength{\parindent}{2em}
+    4.  段落间距
+        1.  \parskip
+        2.  \setlength{\parskip}{0.5em}
+    5.  页码样式
+        1.  \pagenumber{roman} 摘要目录
+        2.  \pagenumber{arabic} 正文
