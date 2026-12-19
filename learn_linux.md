@@ -14,19 +14,19 @@ cd \~ 家目录
 
 ls 显示文件夹内信息
 
-ls -l 显示文件夹内详细文件信息
+ls -l 显示文件夹内详细文件信息 long
 
-ls -a 显示文件夹内隐藏文件信息
+ls -a 显示文件夹内隐藏文件信息 all
 
 ## 3、当前目录 pwd
 
-pdw 显示当前目录
+pwd 显示当前目录 print working directory
 
 ## 4、创建文件夹 mkdir
 
 mkdir dir 创建目录
 
-mkdir -p dir1/dir2/dir3 创建多级目录
+mkdir -p dir1/dir2/dir3 创建多级目录 parents
 
 ## 5、创建文件 touch
 
@@ -108,6 +108,8 @@ rw-r--r--
 ```
 
 ## 1、修改权限 chmod
+u 所有者 g 用户组 o 其他用户 a 全部
++添加
 
 chmod +x 文件 添加权限x
 
@@ -118,12 +120,27 @@ chmod val 文件 设置权限
 # 五、进程与系统资源
 
 ## 1、查看进程 ps
+a 表示显示其他用户的进程
+u 表示以用户相关的详细格式显示
+x 表示包括没有终端的进程
 
-ps aux 查看所有进程
+ps aux 查看所有进程 process status
 
 ps aux | grep ‘\[n]nUNet’ 查看所有进程->管道->查找nnUNet进程
 
+-e 表示显示所有进程
+-o 来自 output format，表示自定义输出格式
+
 ps -eo user,pid,ppid,%cpu,%mem,%etime,stat,cmd | grep nnUNet
+
+user   用户名
+pid    当前进程编号
+ppid   父进程编号
+%cpu   CPU 使用率
+%mem   内存使用率
+etime  已运行时间
+stat   进程状态
+cmd    启动命令
 
 ## 2、查看CPU内存进程 top
 
@@ -141,7 +158,7 @@ free -h
 
 ## 5、查看磁盘空间 df
 
-df -h
+df -h disk free
 
 ## 6、查看文件夹占用空间 du
 
